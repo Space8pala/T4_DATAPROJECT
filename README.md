@@ -1,15 +1,9 @@
 # T4_DATAPROJECT
-Project submission for Data Analysis class by Team 4
-hello team 4
-I would like to aks all of you to create a branch of your own. This will allows you to make edits to the project without the risk of breaking something important.
+## Delete later
+If you havent yet, please create a development branch of your own.
 
-To create your own branch and switch to it you'll need to use the following command:
+Commits should be done the following way:
 
-git checkout -b <branch_name>
+[personal dev branch] ----> dev ----> main
 
-I would like you to name your branches "dev_<your_name>". Ex.: mine would be "dev_szonja". This is to make sure we can tell who owns which branch
-
-## Current tasks
-- migrate everyone to their own branch
-- analyze missing data
-- figure out what each column means
+Only commit to main if someone alse has already looked at your code
